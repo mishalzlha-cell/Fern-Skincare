@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- This lets the page show all the letters, symbols, and emojis -->
+        <meta charset="UTF-8">
+
+        <!-- Makes the page fit the size of the screen -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- Text on the browser tab -->
+        <title>Your Bag</title>
+
+        <!-- Bootstrap styles -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Bootstrap icons, needed for the bag icon and the footer logos -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+        <!-- Loads 2 fonts from Google: one fancy for titles, one simple for regular words -->
+        <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@600;700&display=swap" rel="stylesheet">
+
+        <!-- Our own styles for the cart page -->
+        <link rel="stylesheet" href="cart.css" />
+
+        <!-- ===== THE BAG TRICK (CSS only, no JavaScript) =====
+             every product below starts hidden.
+             :target means "the part whose id is in the link".
+             so cart.html#moisturizer shows only the moisturizer.
+             :has() hides the "empty" box when a product is showing. -->
+        <style>
+            .bag-item {
+                display: none;
+            }
+
+            .bag-item:target {
+                display: block;
+            }
+
+            .cart-page:has(.bag-item:target) .empty-bag {
+                display: none;
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand">
+            <div class="container-fluid">
+
+                <!-- Brand name. Clicking it goes to the home page -->
+                <a class="navbar-brand" href="home.html">🌿 Fern</a>
+
+                <!-- The list of links. ms-auto pushes them to the right side -->
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="skincare.html">Skincare</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="hairbody.html">Hair & Body</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Best_seller.html">Best Sellers</a>
+                    </li>
+                    <!-- active puts the pink line under Bag since we're on this page -->
+                    <li class="nav-item">
+                        <a class="nav-link active" href="cart.html"><i class="bi bi-bag"></i> Bag</a>
+                    </li>
+                </ul>
+
+            </div>
+        </nav>
+
+
+        <!-- ===== HEADER ===== -->
+        <header class="cart-hero">
+            <h1>Your Bag</h1>
+            <p>Simple ingredients, thoughtful skincare.</p>
+        </header>
+
+
+        <div class="container cart-page">
+
+            <!-- ===== EMPTY BAG (shows when no product is picked) ===== -->
+            <div class="empty-bag text-center" style="background-color: white; border: 1px solid #e5e0d5; border-radius: 15px; padding: 50px 30px; max-width: 560px; margin: 0 auto;">
+                <i class="bi bi-bag" style="font-size: 52px; color: #4f7a52;"></i>
+                <h2 style="font-size: 30px; color: #233D32; margin: 14px 0 10px;">Your bag is empty</h2>
+                <p style="color: #5a6b60; font-size: 16px; line-height: 1.7; max-width: 380px; margin: 0 auto 28px;">Looks like you haven't added anything yet. Find something your skin will love.</p>
+                <div class="d-flex flex-wrap gap-3 justify-content-center align-items-center">
+                    <a href="skincare.html" class="btn" style="background-color: #f2c4cf; color: #233D32; border: 1px solid #f2c4cf; border-radius: 6px; font-weight: 700; width: 190px; padding: 11px 0; margin: 0;">Shop Skincare</a>
+                    <a href="Best_seller.html" class="btn" style="background-color: white; color: #233D32; border: 1px solid #233D32; border-radius: 6px; font-weight: 700; width: 190px; padding: 11px 0; margin: 0;">See Best Sellers</a>
+                </div>
+                <p style="color: #8a958e; font-size: 14px; margin: 28px 0 0;">🌿 Every order ships in recycled packaging.</p>
+            </div>
+
+
+            <!-- ===== EACH PRODUCT (hidden until its Add to Bag button is clicked) =====
+                 the id must match the end of the Add to Bag link. Remove goes back to the empty bag. -->
+
+            <!-- Organic Moisturizer -->
+            <div class="bag-item" id="moisturizer">
+                <div class="row g-4">
+                    <div class="col-12 col-lg-8">
+                        <div class="cart-item">
+                            <img src="Fernmoist.webp" alt="Organic Moisturizer">
+                            <div class="flex-grow-1">
+                                <h3>Organic Moisturizer</h3>
+                                <p class="item-note">Fragrance-free, for all skin types</p>
+                                <p class="qty">Qty: 1 · <a href="cart.html" style="color: #b05a5a;">Remove</a></p>
+                            </div>
+                            <p class="price">$17</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <div class="summary">
+                            <h2>Order Summary</h2>
+                            <div class="d-flex justify-content-between"><p>Subtotal</p><p>$17</p></div>
+                            <div class="d-flex justify-content-between"><p>Shipping</p><p>Free</p></div>
+                            <hr>
+                            <div class="d-flex justify-content-between total"><p>Total</p><p>$17</p></div>
+                            <a href="#" class="btn btn-checkout w-100">Checkout</a>
+                            <a href="skincare.html" class="keep-shopping">&larr; Keep shopping</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Organic Cleanser -->
+            <div class="bag-item" id="cleanser">
+                <div class="row g-4">
+                    <div class="col-12 col-lg-8">
+                        <div class="cart-item">
+                            <img src="OrganicCleanser.png" alt="Organic Cleanser">
+                            <div class="flex-grow-1">
+                                <h3>Organic Cleanser</h3>
+                                <p class="item-note">Gentle daily face wash</p>
+                                <p class="qty">Qty: 1 · <a href="cart.html" style="color: #b05a5a;">Remove</a></p>
+                            </div>
+                            <p class="price">$16</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <div class="summary">
+                            <h2>Order Summary</h2>
+                            <div class="d-flex justify-content-between"><p>Subtotal</p><p>$16</p></div>
+                            <div class="d-flex justify-content-between"><p>Shipping</p><p>Free</p></div>
+                            <hr>
+                            <div class="d-flex justify-content-between total"><p>Total</p><p>$16</p></div>
+                            <a href="#" class="btn btn-checkout w-100">Checkout</a>
+                            <a href="skincare.html" class="keep-shopping">&larr; Keep shopping</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hydration Serum -->
+            <div class="bag-item" id="hydration-serum">
+                <div class="row g-4">
+                    <div class="col-12 col-lg-8">
+                        <div class="cart-item">
+                            <img src="Hyd2serum.webp" alt="Hydration Serum">
+                            <div class="flex-grow-1">
+                                <h3>Hydration Serum</h3>
+                                <p class="item-note">Extra moisture boost</p>
+                                <p class="qty">Qty: 1 · <a href="cart.html" style="color: #b05a5a;">Remove</a></p>
+                            </div>
+                            <p class="price">$20</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <div class="summary">
+                            <h2>Order Summary</h2>
+                            <div class="d-flex justify-content-between"><p>Subtotal</p><p>$20</p></div>
+                            <div class="d-flex justify-content-between"><p>Shipping</p><p>Free</p></div>
+                            <hr>
+                            <div class="d-flex justify-content-between total"><p>Total</p><p>$20</p></div>
+                            <a href="#" class="btn btn-checkout w-100">Checkout</a>
+                            <a href="skincare.html" class="keep-shopping">&larr; Keep shopping</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Exfoliation Skin Toner -->
+            <div class="bag-item" id="toner">
+                <div class="row g-4">
+                    <div class="col-12 col-lg-8">
+                        <div class="cart-item">
+                            <img src="Toner.webp" alt="Exfoliation Skin Toner">
+                            <div class="flex-grow-1">
+                                <h3>Exfoliation Skin Toner</h3>
+                                <p class="item-note">Gentle, fragrance-free toner</p>
+                                <p class="qty">Qty: 1 · <a href="cart.html" style="color: #b05a5a;">Remove</a></p>
+                            </div>
+                            <p class="price">$16</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <div class="summary">
+                            <h2>Order Summary</h2>
+                            <div class="d-flex justify-content-between"><p>Subtotal</p><p>$16</p></div>
+                            <div class="d-flex justify-content-between"><p>Shipping</p><p>Free</p></div>
+                            <hr>
+                            <div class="d-flex justify-content-between total"><p>Total</p><p>$16</p></div>
+                            <a href="#" class="btn btn-checkout w-100">Checkout</a>
+                            <a href="skincare.html" class="keep-shopping">&larr; Keep shopping</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skincare Essence -->
+            <div class="bag-item" id="essence">
+                <div class="row g-4">
+                    <div class="col-12 col-lg-8">
+                        <div class="cart-item">
+                            <img src="Essence.webp" alt="Skincare Essence">
+                            <div class="flex-grow-1">
+                                <h3>Skincare Essence</h3>
+                                <p class="item-note">Lightweight prep step</p>
+                                <p class="qty">Qty: 1 · <a href="cart.html" style="color: #b05a5a;">Remove</a></p>
+                            </div>
+                            <p class="price">$17</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <div class="summary">
+                            <h2>Order Summary</h2>
+                            <div class="d-flex justify-content-between"><p>Subtotal</p><p>$17</p></div>
+                            <div class="d-flex justify-content-between"><p>Shipping</p><p>Free</p></div>
+                            <hr>
+                            <div class="d-flex justify-content-between total"><p>Total</p><p>$17</p></div>
+                            <a href="#" class="btn btn-checkout w-100">Checkout</a>
+                            <a href="skincare.html" class="keep-shopping">&larr; Keep shopping</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Finishing Serum -->
+            <div class="bag-item" id="finishing-serum">
+                <div class="row g-4">
+                    <div class="col-12 col-lg-8">
+                        <div class="cart-item">
+                            <img src="FInser.webp" alt="Finishing Serum">
+                            <div class="flex-grow-1">
+                                <h3>Finishing Serum</h3>
+                                <p class="item-note">Last step before moisturizer</p>
+                                <p class="qty">Qty: 1 · <a href="cart.html" style="color: #b05a5a;">Remove</a></p>
+                            </div>
+                            <p class="price">$16</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <div class="summary">
+                            <h2>Order Summary</h2>
+                            <div class="d-flex justify-content-between"><p>Subtotal</p><p>$16</p></div>
+                            <div class="d-flex justify-content-between"><p>Shipping</p><p>Free</p></div>
+                            <hr>
+                            <div class="d-flex justify-content-between total"><p>Total</p><p>$16</p></div>
+                            <a href="#" class="btn btn-checkout w-100">Checkout</a>
+                            <a href="skincare.html" class="keep-shopping">&larr; Keep shopping</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Shampoo -->
+            <div class="bag-item" id="shampoo">
+                <div class="row g-4">
+                    <div class="col-12 col-lg-8">
+                        <div class="cart-item">
+                            <img src="fernshampoo.jpeg" alt="Rosemary & Biotin Shampoo">
+                            <div class="flex-grow-1">
+                                <h3>Rosemary & Biotin Shampoo</h3>
+                                <p class="item-note">Supports strong, healthy hair</p>
+                                <p class="qty">Qty: 1 · <a href="cart.html" style="color: #b05a5a;">Remove</a></p>
+                            </div>
+                            <p class="price">$13</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <div class="summary">
+                            <h2>Order Summary</h2>
+                            <div class="d-flex justify-content-between"><p>Subtotal</p><p>$13</p></div>
+                            <div class="d-flex justify-content-between"><p>Shipping</p><p>Free</p></div>
+                            <hr>
+                            <div class="d-flex justify-content-between total"><p>Total</p><p>$13</p></div>
+                            <a href="#" class="btn btn-checkout w-100">Checkout</a>
+                            <a href="hairbody.html" class="keep-shopping">&larr; Keep shopping</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Conditioner -->
+            <div class="bag-item" id="conditioner">
+                <div class="row g-4">
+                    <div class="col-12 col-lg-8">
+                        <div class="cart-item">
+                            <img src="FernConditioner.jpeg" alt="Fern Conditioner">
+                            <div class="flex-grow-1">
+                                <h3>Fern Conditioner</h3>
+                                <p class="item-note">Softens without weighing hair down</p>
+                                <p class="qty">Qty: 1 · <a href="cart.html" style="color: #b05a5a;">Remove</a></p>
+                            </div>
+                            <p class="price">$13</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <div class="summary">
+                            <h2>Order Summary</h2>
+                            <div class="d-flex justify-content-between"><p>Subtotal</p><p>$13</p></div>
+                            <div class="d-flex justify-content-between"><p>Shipping</p><p>Free</p></div>
+                            <hr>
+                            <div class="d-flex justify-content-between total"><p>Total</p><p>$13</p></div>
+                            <a href="#" class="btn btn-checkout w-100">Checkout</a>
+                            <a href="hairbody.html" class="keep-shopping">&larr; Keep shopping</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Body Wash -->
+            <div class="bag-item" id="bodywash">
+                <div class="row g-4">
+                    <div class="col-12 col-lg-8">
+                        <div class="cart-item">
+                            <img src="FernBodywash.jpeg" alt="Hydrating Body Wash">
+                            <div class="flex-grow-1">
+                                <h3>Hydrating Body Wash</h3>
+                                <p class="item-note">pH-balanced, never leaves skin tight</p>
+                                <p class="qty">Qty: 1 · <a href="cart.html" style="color: #b05a5a;">Remove</a></p>
+                            </div>
+                            <p class="price">$15</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <div class="summary">
+                            <h2>Order Summary</h2>
+                            <div class="d-flex justify-content-between"><p>Subtotal</p><p>$15</p></div>
+                            <div class="d-flex justify-content-between"><p>Shipping</p><p>Free</p></div>
+                            <hr>
+                            <div class="d-flex justify-content-between total"><p>Total</p><p>$15</p></div>
+                            <a href="#" class="btn btn-checkout w-100">Checkout</a>
+                            <a href="hairbody.html" class="keep-shopping">&larr; Keep shopping</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lotion -->
+            <div class="bag-item" id="lotion">
+                <div class="row g-4">
+                    <div class="col-12 col-lg-8">
+                        <div class="cart-item">
+                            <img src="fernlotion.jpeg" alt="Hydrating Lotion">
+                            <div class="flex-grow-1">
+                                <h3>Hydrating Lotion</h3>
+                                <p class="item-note">Absorbs fast, never greasy</p>
+                                <p class="qty">Qty: 1 · <a href="cart.html" style="color: #b05a5a;">Remove</a></p>
+                            </div>
+                            <p class="price">$16</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <div class="summary">
+                            <h2>Order Summary</h2>
+                            <div class="d-flex justify-content-between"><p>Subtotal</p><p>$16</p></div>
+                            <div class="d-flex justify-content-between"><p>Shipping</p><p>Free</p></div>
+                            <hr>
+                            <div class="d-flex justify-content-between total"><p>Total</p><p>$16</p></div>
+                            <a href="#" class="btn btn-checkout w-100">Checkout</a>
+                            <a href="hairbody.html" class="keep-shopping">&larr; Keep shopping</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Body Scrub -->
+            <div class="bag-item" id="bodyscrub">
+                <div class="row g-4">
+                    <div class="col-12 col-lg-8">
+                        <div class="cart-item">
+                            <img src="Fernbodyscrub.jpeg" alt="Exfoliating Body Scrub">
+                            <div class="flex-grow-1">
+                                <h3>Exfoliating Body Scrub</h3>
+                                <p class="item-note">Smooths rough texture gently</p>
+                                <p class="qty">Qty: 1 · <a href="cart.html" style="color: #b05a5a;">Remove</a></p>
+                            </div>
+                            <p class="price">$16</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <div class="summary">
+                            <h2>Order Summary</h2>
+                            <div class="d-flex justify-content-between"><p>Subtotal</p><p>$16</p></div>
+                            <div class="d-flex justify-content-between"><p>Shipping</p><p>Free</p></div>
+                            <hr>
+                            <div class="d-flex justify-content-between total"><p>Total</p><p>$16</p></div>
+                            <a href="#" class="btn btn-checkout w-100">Checkout</a>
+                            <a href="hairbody.html" class="keep-shopping">&larr; Keep shopping</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div><!-- end container -->
+
+
+        <!-- ===== FOOTER (same as the other pages) ===== -->
+        <footer class="site-footer">
+
+            <!-- top bar of quick links -->
+            <div class="footer-topbar">
+                <a href="home.html">Home</a> | <a href="skincare.html">Skincare</a> | <a href="hairbody.html">Hair & Body</a> | <a href="Best_seller.html">Best Sellers</a>
+            </div>
+
+            <div class="container py-5">
+                <div class="row gy-4">
+
+                    <!-- Stay Updated -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <h5>Stay Updated</h5>
+                        <div class="d-flex gap-2">
+                            <input type="email" class="form-control footer-input" placeholder="Email Address">
+                            <button class="btn footer-btn" type="button">Submit</button>
+                        </div>
+                        <p class="footer-small mt-2">By providing your email, you agree to our Terms & Conditions and Privacy Policy. Receive alerts about offers, deals and more!</p>
+                        <div class="footer-pay">
+                            <i class="bi bi-credit-card-2-front"></i>
+                            <i class="bi bi-paypal"></i>
+                            <i class="bi bi-apple"></i>
+                            <i class="bi bi-google"></i>
+                        </div>
+                    </div>
+
+                    <!-- Need Help -->
+                    <div class="col-6 col-lg-3">
+                        <h5>Need Help?</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">Returns & Exchanges</a></li>
+                            <li><a href="#">Track Order</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- About Us. #story jumps to the Our Story section on the home page -->
+                    <div class="col-6 col-lg-2">
+                        <h5>About Us</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="home.html#story">Our Story</a></li>
+                            <li><a href="#">Our Ingredients</a></li>
+                            <li><a href="#">Sustainability</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Follow Us -->
+                    <div class="col-6 col-lg-3">
+                        <h5>Follow Us</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#"><i class="bi bi-instagram"></i> Instagram</a></li>
+                            <li><a href="#"><i class="bi bi-tiktok"></i> TikTok</a></li>
+                            <li><a href="#"><i class="bi bi-facebook"></i> Facebook</a></li>
+                            <li><a href="#"><i class="bi bi-youtube"></i> YouTube</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- bottom copyright line -->
+            <div class="footer-bottom">
+                © Fern | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a>
+            </div>
+
+        </footer>
+
+    </body>
+</html>

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <head>
+        <!-- This lets the page show all the letters, symbols, and emojis -->
+        <meta charset="UTF-8">
+
+        <!-- Makes the page fit the size of the screen -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- Text on the browser tab -->
+        <title>Fern Skincare</title>
+
+        <!-- Bootstrap styles -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Bootstrap icons, needed for the bag icon and the logos in the footer -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+        <!-- Loads 3 fonts from Google: one fancy for titles, one simple for regular words, one handwritten for the jingle -->
+        <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+
+        <!-- Our own styles for the home page -->
+        <link rel="stylesheet" href="home.css" />
+    </head>
+
+    <body>
+
+
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand">
+            <div class="container-fluid">
+
+                <!-- Brand name. Clicking it goes to the home page -->
+                <a class="navbar-brand" href="home.html">🌿 Fern</a>
+
+                <!-- The list of links. ms-auto pushes them to the right side -->
+                <ul class="navbar-nav ms-auto">
+
+                    <!-- Each link opens one of our pages -->
+                    <li class="nav-item">
+                        <a class="nav-link active" href="home.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="skincare.html">Skincare</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="hairbody.html">Hair & Body</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="Best_seller.html">Best Sellers</a>
+                    </li>
+
+                    <!-- opens the bag page. bi-bag is a little bag icon -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html"><i class="bi bi-bag"></i> Bag</a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </nav>
+
+        <!-- Start of Header --> 
+        <header class="hero" style="padding: 70px 40px;">
+
+            <div class="container">
+
+                <!-- row = text on the left, picture on the right. stacks on phones -->
+                <!-- align-items-center lines them up in the middle, g-5 adds space between -->
+                <div class="row align-items-center g-5">
+
+                    <!-- ===== LEFT SIDE: the words ===== -->
+                    <!-- text-center on phones, text-md-start puts it on the left on laptops -->
+                    <div class="col-12 col-md-6 text-center text-md-start">
+
+                        <!-- this produced the small little text above the title -->
+                        <p class="small-title" style="margin: 0 0 12px; text-align: inherit;">Gentle. Clear. Ingredient-first.</p>
+
+                        <!-- The slogan for the company -->
+                        <h1 style="font-size: 52px; line-height: 1.1; max-width: none; margin: 0 0 16px;">Know what you're wearing.</h1>
+
+                        <!-- the jingle in its own handwritten font -->
+                        <p class="jingle" style="font-size: 24px; max-width: none; margin: 0 0 16px;">Simple skincare with every ingredient explained. No gimmicks, no guesswork.</p>
+
+                        <!-- more detail about what makes Fern different -->
+                        <p style="font-size: 16px; line-height: 1.7; color: #4a5a52; max-width: 460px; margin: 0 0 24px;">Every Fern product lists what's inside and tells you why it's there in plain words, so you can pick what's right for your skin with confidence.</p>
+
+                        <!-- three little tags about the brand -->
+                        <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-md-start">
+                            <span class="badge rounded-pill border" style="background-color: white; color: #2c3e50; font-weight: 600; padding: 8px 14px;">Fragrance-free</span>
+                            <span class="badge rounded-pill border" style="background-color: white; color: #2c3e50; font-weight: 600; padding: 8px 14px;">All skin types</span>
+                            <span class="badge rounded-pill border" style="background-color: white; color: #2c3e50; font-weight: 600; padding: 8px 14px;">Recycled bottles</span>
+                        </div>
+
+                    </div>
+
+                    <!-- ===== RIGHT SIDE: the product picture ===== -->
+                    <div class="col-12 col-md-6 text-center">
+                        <!-- white rounded box behind the bottle so it stands out from the green -->
+                        <div style="background-color: white; border-radius: 20px; padding: 30px; display: inline-block;">
+                            <img src="Fernmoist.webp" alt="Fern Organic Moisturizer" style="max-height: 340px; max-width: 100%; object-fit: contain;">
+                        </div>
+                    </div>
+
+                </div><!-- end row -->
+
+            </div>
+        </header>
+        <!-- end of the heder section -->
+
+
+<!-- Care Categories Section -->
+<section class="care-section">
+
+    <h2>Care for Every Part of You.</h2>
+    <!-- style centers this line under the title -->
+    <p class="care-subtitle" style="text-align: center; max-width: 600px; margin: 0 auto;">
+        Explore our collections and find the right care for your everyday routine.
+    </p>
+
+    <div class="care-container">
+
+        <!-- Skincare -->
+        <div class="care-card">
+            <img src="OrganicCleanser.png"
+                 alt="Skincare products">
+
+            <h3>Skincare</h3>
+            <p>Gentle formulas to keep your skin feeling fresh and hydrated. Build a full routine with our cleanser, toner, essence, serums and moisturizer, each made with simple ingredients you can actually understand.</p>
+
+            <a href="skincare.html">Explore Skincare →</a>
+        </div>
+
+        <!-- Best Sellers -->
+        <div class="care-card">
+            <!-- Fern hydration serum photo, since it's one of our best sellers -->
+            <img src="Hyd2serum.webp"
+                 alt="Fern Hydration Serum, one of our best sellers">
+
+            <h3>Best Sellers</h3>
+            <p>Our most-loved skincare essentials, picked by our customers. Not sure where to start? These are the products people come back for again and again.</p>
+
+            <a href="./Best_seller.html">Explore Our Best Sellers →</a>
+        </div>
+
+        <!-- Body Care -->
+        <div class="care-card">
+            <!-- style makes this photo the same size as the others so the text fits -->
+            <img src="./FernBodywash.jpeg"
+                 alt="Body care products"
+                 style="height: 250px; object-fit: contain;">
+
+            <h3>Body Care</h3>
+            <p>Everyday hydration and gentle care from head to toe. Our body wash and hair care use nourishing ingredients that clean without drying you out, so your skin and hair stay soft all day.</p>
+
+            <a href="hairbody.html">Explore Hair & Body Care →</a>
+        </div>
+
+    </div>
+    
+</section>
+
+
+<!-- ===== OUR STORY ===== -->
+<!-- id="story" lets the footer link jump straight down to here -->
+<section id="story" style="background-color: #eef4ec; padding: 70px 30px;">
+    <div class="container">
+
+        <!-- text on the left, picture on the right. stacks on phones -->
+        <div class="row align-items-center g-5">
+
+            <div class="col-12 col-md-6">
+                <h2 style="font-size: 36px; color: #233D32; margin-bottom: 16px;">Our Story</h2>
+                <p style="font-size: 16px; line-height: 1.7; color: #4a5a52;">Fern started with a simple question: why is it so hard to know what's in a bottle of skincare? Most labels are full of long ingredient names and big promises, and they rarely explain what anything does.</p>
+                <p style="font-size: 16px; line-height: 1.7; color: #4a5a52;">We wanted to change that. Every Fern product lists its ingredients and tells you why each one is there, in plain words. No gimmicks, no guesswork, and no paying extra for a trend.</p>
+                <p style="font-size: 16px; line-height: 1.7; color: #4a5a52;">Our goal is to help you make smart, confident choices about what goes on your skin, whether you're building your first routine or cutting yours down to what works.</p>
+            </div>
+
+            <div class="col-12 col-md-6 text-center">
+                <!-- white rounded box behind the bottle, same as the header -->
+                <div style="background-color: white; border-radius: 20px; padding: 30px; display: inline-block;">
+                    <img src="Essence.webp" alt="Fern Skincare Essence" style="max-height: 320px; max-width: 100%; object-fit: contain;">
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+    <footer class="site-footer">
+
+    <!-- top bar of quick links -->
+    <div class="footer-topbar">
+        <a href="home.html">Home</a> | <a href="skincare.html">Skincare</a> | <a href="hairbody.html">Hair & Body</a> | <a href="Best_seller.html">Best Sellers</a>
+    </div>
+
+    <div class="container py-5">
+        <div class="row gy-4">
+
+            <!-- Stay Updated -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <h5>Stay Updated</h5>
+                <div class="d-flex gap-2">
+                    <input type="email" class="form-control footer-input" placeholder="Email Address">
+                    <button class="btn footer-btn" type="button">Submit</button>
+                </div>
+                <p class="footer-small mt-2">By providing your email, you agree to our Terms & Conditions and Privacy Policy. Receive alerts about offers, deals and more!</p>
+                <div class="footer-pay">
+                    <i class="bi bi-credit-card-2-front"></i>
+                    <i class="bi bi-paypal"></i>
+                    <i class="bi bi-apple"></i>
+                    <i class="bi bi-google"></i>
+                </div>
+            </div>
+
+            <!-- Need Help -->
+            <div class="col-6 col-lg-3">
+                <h5>Need Help?</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Returns & Exchanges</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- About Us -->
+            <div class="col-6 col-lg-2">
+                <h5>About Us</h5>
+                <ul class="list-unstyled">
+                    <!-- #story jumps to the Our Story section on this page -->
+                    <li><a href="#story">Our Story</a></li>
+                    <li><a href="#">Our Ingredients</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                </ul>
+            </div>
+
+            <!-- Follow Us -->
+            <!-- col-6 lets it sit next to About Us instead of under it -->
+            <div class="col-6 col-lg-3">
+                <h5>Follow Us</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#"><i class="bi bi-instagram"></i> Instagram</a></li>
+                    <li><a href="#"><i class="bi bi-tiktok"></i> TikTok</a></li>
+                    <li><a href="#"><i class="bi bi-facebook"></i> Facebook</a></li>
+                    <li><a href="#"><i class="bi bi-youtube"></i> YouTube</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+    
+
+    <!-- bottom copyright line -->
+    <div class="footer-bottom">
+        © Fern | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a>
+    </div>
+
+
+
+</footer>
+
+    </body>
+</html>

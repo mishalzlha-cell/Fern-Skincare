@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- This lets the page show all the letters, symbols, and emojis -->
+        <meta charset="UTF-8">
+
+        <!-- Makes the page fit the size of the screen -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- Text on the browser tab -->
+        <title>Your Bag</title>
+
+        <!-- Bootstrap styles -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Bootstrap icons, needed for the bag icon and the footer logos -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+        <!-- Loads 2 fonts from Google: one fancy for titles, one simple for regular words -->
+        <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@600;700&display=swap" rel="stylesheet">
+
+        <!-- uses the same styles as the main bag page -->
+        <link rel="stylesheet" href="cart.css" />
+    </head>
+
+    <body>
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="home.html">🌿 Fern</a>
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="skincare.html">Skincare</a></li>
+                    <li class="nav-item"><a class="nav-link" href="hairbody.html">Hair & Body</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Best_seller.html">Best Sellers</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="cart.html"><i class="bi bi-bag"></i> Bag (1)</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- green band at the top, same as the other pages -->
+        <header class="cart-hero">
+            <h1>Your Bag</h1>
+            <p>Simple ingredients, thoughtful skincare.</p>
+        </header>
+
+        <div class="container cart-page">
+            <!-- product on the left, total on the right (stacked on phones) -->
+            <div class="row g-4">
+
+                <div class="col-12 col-lg-8">
+                    <div class="cart-item">
+                        <img src="Fernmoist.webp" alt="Organic Moisturizer">
+                        <div class="flex-grow-1">
+                            <h3>Organic Moisturizer</h3>
+                            <p class="item-note">Fragrance-free, for all skin types</p>
+                            <!-- Remove goes back to the empty bag page -->
+                            <p class="qty">Qty: 1 · <a href="cart.html" style="color: #b05a5a;">Remove</a></p>
+                        </div>
+                        <p class="price">$17</p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-4">
+                    <div class="summary">
+                        <h2>Order Summary</h2>
+                        <div class="d-flex justify-content-between"><p>Subtotal</p><p>$17</p></div>
+                        <div class="d-flex justify-content-between"><p>Shipping</p><p>Free</p></div>
+                        <hr>
+                        <div class="d-flex justify-content-between total"><p>Total</p><p>$17</p></div>
+                        <a href="#" class="btn btn-checkout w-100">Checkout</a>
+                        <a href="skincare.html" class="keep-shopping">&larr; Keep shopping</a>
+                        <p class="eco-note">🌿 Every order ships in recycled packaging.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Footer (same as the other pages) -->
+        <footer class="site-footer">
+            <div class="footer-topbar">
+                <a href="home.html">Home</a> | <a href="skincare.html">Skincare</a> | <a href="hairbody.html">Hair & Body</a> | <a href="Best_seller.html">Best Sellers</a>
+            </div>
+            <div class="container py-5">
+                <div class="row gy-4">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <h5>Stay Updated</h5>
+                        <div class="d-flex gap-2">
+                            <input type="email" class="form-control footer-input" placeholder="Email Address">
+                            <button class="btn footer-btn" type="button">Submit</button>
+                        </div>
+                        <p class="footer-small mt-2">By providing your email, you agree to our Terms & Conditions and Privacy Policy. Receive alerts about offers, deals and more!</p>
+                        <div class="footer-pay">
+                            <i class="bi bi-credit-card-2-front"></i>
+                            <i class="bi bi-paypal"></i>
+                            <i class="bi bi-apple"></i>
+                            <i class="bi bi-google"></i>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <h5>Need Help?</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">Returns & Exchanges</a></li>
+                            <li><a href="#">Track Order</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-6 col-lg-2">
+                        <h5>About Us</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="home.html#story">Our Story</a></li>
+                            <li><a href="#">Our Ingredients</a></li>
+                            <li><a href="#">Sustainability</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <h5>Follow Us</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#"><i class="bi bi-instagram"></i> Instagram</a></li>
+                            <li><a href="#"><i class="bi bi-tiktok"></i> TikTok</a></li>
+                            <li><a href="#"><i class="bi bi-facebook"></i> Facebook</a></li>
+                            <li><a href="#"><i class="bi bi-youtube"></i> YouTube</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                © Fern | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a>
+            </div>
+        </footer>
+
+    </body>
+</html>

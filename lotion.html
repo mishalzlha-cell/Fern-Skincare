@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hair & Body</title>
+
+    <!-- Bootstrap styles -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    
+
+    <!-- Our own styles -->
+    <link rel="stylesheet" href="hairbody.css" />
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="home.html">🌿 Fern</a>
+
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="home.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="skincare.html">Skincare</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="hairbody.html">Hair & Body</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Best_seller.html">Best Sellers</a>
+                </li>
+                <!-- opens the bag page. bi-bag is a little bag icon -->
+                <li class="nav-item">
+                    <a class="nav-link" href="cart.html"><i class="bi bi-bag"></i> Bag (3)</a>
+                </li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="ns">
+        <div class="hairbody">
+        <h1>Care Beyond the Face</h1>
+        <p>Easy, gentle formulas built for your everyday hair and body routine.</p>
+        </div>
+    </header>
+
+    <!-- Products -->
+    <!-- position-relative z-2 keeps the Add to Bag button clickable on top of the card link -->
+    <div class="container hairbody-products">
+        <div class="row gy-4 justify-content-center">
+
+            <!-- Shampoo -->
+            <div class="col-12 col-md-4">
+                <div class="card h-100">
+                    <a href="shampoo.html"><img src="./fernshampoo.jpeg" class="card-img-top" alt="Fern Shampoo"></a>
+                    <div class="card-body d-flex flex-column">
+                    <p class="fw-semibold fs-2"><a href="shampoo.html" class="text-decoration-none text-reset stretched-link">Rosemary & Biotin Shampoo</a></p>
+                    <p class="card-text">A nourishing shampoo that supports natural hair growth and strength without stripping your scalp of its natural oils.</p>
+                     <p class="fw-semibold fs-2 mt-auto">$13</p>
+                    <a href="cart.html" class="btn btn-primary align-self-start position-relative z-2">Add to Bag</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Conditioner -->
+            <div class="col-12 col-md-4">
+                <div class="card h-100">
+                    <a href="conditioner.html"><img src="./FernConditioner.jpeg" class="card-img-top" alt="Fern Conditioner"></a>
+                    <div class="card-body d-flex flex-column">
+                    <p class="fw-semibold fs-2"><a href="conditioner.html" class="text-decoration-none text-reset stretched-link">Fern Conditioner</a></p>
+                    <p class="card-text">A strengthening conditioner with rosemary and biotin that softens and fortifies strands to support natural hair growth without weighing hair down.</p>
+                    <p class="fw-semibold fs-2 mt-auto">$13</p>
+                    <a href="cart.html" class="btn btn-primary align-self-start position-relative z-2">Add to Bag</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Body Wash -->
+            <div class="col-12 col-md-4">
+                <div class="card h-100">
+                    <a href="bodywash.html"><img src="./FernBodywash.jpeg" class="card-img-top" alt="Fern Bodywash"></a>
+                    <div class="card-body d-flex flex-column">
+                        <p class="fw-semibold fs-2"><a href="bodywash.html" class="text-decoration-none text-reset stretched-link">Fern Hydrating & Moisturizing Body Wash</a></p>
+                        <p class="card-text">A gentle, pH-balanced body wash with ceramides and glycerin that cleanses and hydrates skin to support a healthy moisture barrier without leaving it dry or tight.</p>
+                        <p class="fw-semibold fs-2 mt-auto">$15</p>
+                        <a href="cart.html" class="btn btn-primary align-self-start position-relative z-2">Add to Bag</a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Lotion -->
+            <div class="col-12 col-md-4">
+                <div class="card h-100">
+                    <a href="lotion.html"><img src="./fernlotion.jpeg" class="card-img-top" alt="Fern Lotion"></a>
+                    <div class="card-body d-flex flex-column">
+                    <p class="fw-semibold fs-2"><a href="lotion.html" class="text-decoration-none text-reset stretched-link">Fern Hydrating & Moisturizing Lotion</a></p>
+                        <p class="card-text">A lightweight body lotion with squalane and shea butter that absorbs quickly to keep skin soft and hydrated without feeling greasy.</p>
+                        <p class="fw-semibold fs-2 mt-auto">$16</p>
+                        <a href="cart.html" class="btn btn-primary align-self-start position-relative z-2">Add to Bag</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Body Scrub -->
+            <div class="col-12 col-md-4">
+                <div class="card h-100">
+                    <a href="bodyscrub.html"><img src="./Fernbodyscrub.jpeg" class="card-img-top" alt="Fern Body Scrub"></a>
+                    <div class="card-body d-flex flex-column">
+                        <p class="fw-semibold fs-2"><a href="bodyscrub.html" class="text-decoration-none text-reset stretched-link">Fern Exfoliating Body Scrub</a></p>
+                        <p class="card-text">A gentle exfoliating body scrub with lactic acid and jojoba beads that smooths rough texture and leaves skin soft without irritation.</p>
+                        <p class="fw-semibold fs-2 mt-auto">$16</p>
+                        <a href="cart.html" class="btn btn-primary align-self-start position-relative z-2">Add to Bag</a>
+                    </div>
+                </div>
+            </div>
+
+        </div><!-- end row -->
+    </div><!-- end container -->
+
+    <!-- Did You Know Section -->
+    <div class="did-you-know">
+        <h1>Did You Know?</h1>
+        <h3>• Rosemary is commonly used in hair care products to support a healthy scalp.</h3>
+        <h3>• Biotin is a vitamin often included in hair care products to support healthy-looking hair.</h3>
+        <h3>• Ceramides help support the skin's natural moisture barrier.</h3>
+        <h3>• Glycerin attracts moisture and helps keep your skin hydrated.</h3>
+        <h3>• Shea butter helps soften dry skin and lock in moisture.</h3>
+        <h3>• Lactic acid helps exfoliate dead skin cells and smooth rough skin.</h3>
+        <h3>• Jojoba oil is commonly used in skincare to soften and moisturize skin.</h3>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-topbar">
+            <a href="home.html">Home</a> | <a href="skincare.html">Skincare</a> | <a href="hairbody.html">Hair & Body</a> | <a href="Best_seller.html">Best Sellers</a>
+        </div>
+
+        <div class="container py-5">
+            <div class="row gy-4">
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <h5>Stay Updated</h5>
+                    <div class="d-flex gap-2">
+                        <input type="email" class="form-control footer-input" placeholder="Email Address">
+                        <button class="btn footer-btn" type="button">Submit</button>
+                    </div>
+                    <p class="footer-small mt-2">By providing your email, you agree to our Terms & Conditions and Privacy Policy. Receive alerts about offers, deals and more!</p>
+                    <div class="footer-pay">
+                        <i class="bi bi-credit-card-2-front"></i>
+                        <i class="bi bi-paypal"></i>
+                        <i class="bi bi-apple"></i>
+                        <i class="bi bi-google"></i>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <h5>Need Help?</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-lg-2">
+                    <h5>About Us</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Our Ingredients</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                    </ul>
+                </div>
+
+                <!-- col-6 lets it sit next to About Us instead of under it -->
+                <div class="col-6 col-lg-3">
+                    <h5>Follow Us</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#"><i class="bi bi-instagram"></i> Instagram</a></li>
+                        <li><a href="#"><i class="bi bi-tiktok"></i> TikTok</a></li>
+                        <li><a href="#"><i class="bi bi-facebook"></i> Facebook</a></li>
+                        <li><a href="#"><i class="bi bi-youtube"></i> YouTube</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © Fern | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a>
+        </div>
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- This lets the page show all the letters, symbols, and emojis -->
+    <meta charset="UTF-8">
+
+    <!-- Makes the page fit the size of the screen -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Text on the browser tab -->
+    <title>Fern Conditioner</title>
+
+    <!-- Bootstrap styles -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+    <!-- Our own styles -->
+    <link rel="stylesheet" href="hairbody.css" />
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand">
+        <div class="container-fluid">
+
+            <!-- Brand name. Clicking it goes to the home page -->
+            <a class="navbar-brand" href="home.html">🌿 Fern</a>
+
+            <!-- The list of links. ms-auto pushes them to the right side -->
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="home.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link " href="skincare.html">Skincare</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="hairbody.html">Hair & Body</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="Best_seller.html">Best Sellers</a>
+                </li>
+
+            </ul>
+
+        </div>
+    </nav>
+
+    <!-- the container keeps the content centered with space on the sides -->
+    <div class="container my-5">
+
+        <!-- link back to the Hair & Body page -->
+        <a href="hairbody.html" class="text-decoration-none" style = "color:#4a7c59;">&larr; Back to Hair & Body</a>
+
+        <div class="row mt-4 align-items-center"> <!-- image on the left, details on the right (stacked on phones) -->
+
+            <!-- product image -->
+            <div class="col-12 col-md-6 mb-4 mb-md-0">
+                <img src="./FernConditioner.jpeg" class="img-fluid rounded" alt="Fern Conditioner">
+            </div>
+
+            <!-- product details -->
+            <div class="col-12 col-md-6">
+                <h1>Fern Conditioner</h1>
+                <p class="t">A strengthening conditioner with rosemary and biotin that softens and fortifies strands to support natural hair growth without weighing hair down.</p>
+                <p class="ts">$13</p>
+                <a href="#" class="btn btn-primary">Add to Bag</a>
+                
+                <!-- Eco-Friendly & Clean Standards Strip -->
+                <div class="d-flex flex-wrap gap-2 mt-4 pt-3 border-top">
+                    <span class="badge rounded-pill bg-light text-dark border">Biodegradable Formula</span>
+                    <span class="badge rounded-pill bg-light text-dark border">100% Recycled Bottle</span>
+                    <span class="badge rounded-pill bg-light text-dark border">Sulfate & Silicone-Free</span>
+                    <span class="badge rounded-pill bg-light text-dark border">Cruelty-Free</span>
+                </div>
+
+                <!-- Key Ingredients -->
+                <div class="mt-4">
+                    <h6 class="fw-bold mb-2">What’s Inside &amp; Why</h6>
+                    <ul class="list-unstyled small text-muted mb-3">
+                        <li class="mb-2">
+                            <strong class="text-dark">Rosemary Leaf Oil:</strong> <!-- strong is used to bold-->
+                            Stimulates the scalp and supports healthy hair growth.
+                        </li>
+                        <li class="mb-2">
+                            <strong class="text-dark">Biotin (Vitamin B7):</strong>
+                            Strengthens weak strands to help reduce breakage.
+                        </li>
+                        <li class="mb-2">
+                            <strong class="text-dark">Cetyl Alcohol & Plant Emollients:</strong>
+                            Smooths the hair cuticle and adds slip for easy detangling without heavy silicones.
+                        </li>
+                        <li>
+                            <strong class="text-dark">Aloe Vera &amp; Glycerin:</strong>
+                            Hydrates the scalp and keeps hair soft without synthetic silicones.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Collapsible Full Ingredient List -->
+                <div class="accordion accordion-flush border-top border-bottom" id="shampooIngredients">
+                    <div class="accordion-item bg-transparent">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed px-0 bg-transparent shadow-none small fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#fullIngredientList">
+                                Full Ingredient List
+                            </button>
+                        </h2>
+                        <div id="fullIngredientList" class="accordion-collapse collapse" data-bs-parent="#shampooIngredients">
+                            <div class="accordion-body px-0 pt-0 small text-muted">
+                                Water (Aqua), Cetyl Alcohol, Stearyl Alcohol, Glycerin, Aloe Barbadensis Leaf Juice, Rosmarinus Officinalis (Rosemary) Leaf Oil, Biotin, Behentrimonium Methosulfate, Panthenol (Pro-Vitamin B5), Citric Acid, Potassium Sorbate, Sodium Benzoate.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div><!-- end row-->
+    </div><!-- ends container-->
+
+    <!-- Bootstrap JavaScript, needed so the full ingredient list dropdown can open and close -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

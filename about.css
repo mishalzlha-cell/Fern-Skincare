@@ -1,0 +1,229 @@
+/* ===== FERN COLORS =====
+   Deep Forest Green  #233D32
+   Fern Green         #4f7a52
+   Soft Green         #e2efdf
+   Cream              #fbf8f4
+   Pink               #f2c4cf */
+
+
+/* The entire page */
+body {
+    background-color: #fbf8f4;
+    font-family: "Nunito", sans-serif;
+    color: #2c3e50;
+}
+
+/* fancy font for titles */
+h1, h2, h3 {
+    font-family: "Fraunces", serif;
+}
+
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background-color: #fbf8f4;
+    border-bottom: 2px solid #f2c4cf;
+    padding: 18px 40px;
+}
+
+.navbar-brand {
+    font-family: "Fraunces", serif;
+    font-size: 26px;
+    color: #4f7a52;
+}
+
+.nav-link {
+    color: #2c3e50;
+    margin-left: 20px;
+}
+
+.nav-link:hover {
+    color: #5b8db8;
+}
+
+
+/* ===== HEADER ===== */
+.about-hero {
+    background-color: #e2efdf;
+    text-align: center;
+    padding: 70px 30px;
+}
+
+/* little blue words on top */
+.small-title {
+    font-style: italic;
+    font-size: 17px;
+    color: #5b8db8;
+    margin-bottom: 10px;
+}
+
+.about-hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+/* the handwritten slogan */
+.jingle {
+    font-family: "Caveat", cursive;
+    font-size: 26px;
+    margin: 0;
+}
+
+
+/* ===== EVERY SECTION ===== */
+.about-section {
+    padding: 70px 30px;
+}
+
+.about-section h2 {
+    font-size: 34px;
+    color: #233D32;
+    margin-bottom: 16px;
+}
+
+.about-section p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4a5a52;
+}
+
+/* the small line under a section title */
+.section-subtitle {
+    text-align: center;
+    max-width: 560px;
+    margin: 0 auto 40px;
+}
+
+
+/* ===== OUR STORY PICTURE ===== */
+/* white rounded box behind the bottle */
+.photo-box {
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px;
+    display: inline-block;
+}
+
+.photo-box img {
+    max-height: 320px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+
+/* ===== OUR INGREDIENTS ===== */
+/* light green background so this section stands apart */
+.ingredients {
+    background-color: #eef4ec;
+}
+
+/* each ingredient box */
+.ingredient-card {
+    background-color: white;
+    border: 1px solid #dfe8dc;
+    border-radius: 14px;
+    padding: 24px;
+    height: 100%;              /* every box in a row is the same height */
+}
+
+.ingredient-card h3 {
+    font-size: 20px;
+    color: #4f7a52;
+    margin-bottom: 8px;
+}
+
+.ingredient-card p {
+    font-size: 15px;
+    margin: 0;
+}
+
+/* the "What we leave out" line */
+.leave-out {
+    text-align: center;
+    margin-top: 36px;
+}
+
+
+/* ===== SUSTAINABILITY ===== */
+/* the big green icons */
+.eco-icon {
+    font-size: 40px;
+    color: #4f7a52;
+}
+
+.about-section .col-md-4 h3 {
+    font-size: 20px;
+    margin: 12px 0 6px;
+}
+
+
+/* ===== FOOTER (same as the other pages) ===== */
+.site-footer {
+    background-color: #183D32;
+    color: #F5F5E9;
+}
+
+.footer-topbar {
+    text-align: center;
+    padding: 12px;
+    border-bottom: 1px solid rgba(245, 245, 233, 0.3);
+    font-size: 15px;
+}
+
+.site-footer h5 {
+    font-family: "Fraunces", serif;
+    color: #DDE8C8;
+    margin-bottom: 18px;
+}
+
+.site-footer a {
+    color: #B9D5A8;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: #f2c4cf;
+}
+
+.site-footer li {
+    margin-bottom: 8px;
+}
+
+.footer-input {
+    background: transparent;
+    border: 1px solid #F5F5E9;
+    color: #F5F5E9;
+}
+
+.footer-input::placeholder {
+    color: #c9d6c3;
+}
+
+.footer-btn {
+    background-color: #4f7a52;
+    color: white;
+}
+
+.footer-btn:hover {
+    background-color: #f2c4cf;
+    color: #2c3e50;
+}
+
+.footer-small {
+    font-size: 12px;
+    color: #c9d6c3;
+}
+
+.footer-pay {
+    font-size: 28px;
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 14px;
+    font-size: 13px;
+    border-top: 1px solid rgba(245, 245, 233, 0.3);
+}

@@ -1,0 +1,314 @@
+/* The entire page */
+
+/*Deep Forest Green — #233D32
+
+Fern Green — #526B52
+
+Warm Ivory — #E9E5D9
+
+Soft Sage Beige — #C5B99F
+
+Muted Gold — #B69A65
+
+Charcoal — #292B27*/
+
+/* The entire page */
+
+body {
+    background-color: #fbf8f4;
+    font-family: "Nunito", sans-serif;
+    color: #2c3e50;
+}
+
+/* fancy font for titles */
+h1, h2, h3 {
+    font-family: "Fraunces", serif;
+}
+
+
+/* This is working on the navbar*/
+
+/* This makes the navbar cream with a thin pink line under it */
+.navbar {
+    background-color: #fbf8f4;
+    border-bottom: 2px solid #f2c4cf;
+   /* adds space around the navbar */
+    padding: 18px 40px;
+}
+
+
+
+/* fern in green */
+.navbar-brand {
+    font-family: "Fraunces", serif;
+    font-size: 26px;
+    color: #4f7a52;
+}
+
+.nav-link {
+    color: #2c3e50;
+  /* adds space between the links */
+    margin-left: 20px;
+    background-image: linear-gradient(rgb(242, 196, 207), rgb(242, 196, 207));
+    background-repeat: no-repeat;
+    background-position: center calc(100% - 8px);
+    background-size: 0% 2px;
+    transition: background-size 0.3s ease, color 0.3s ease;
+}
+
+/* pink line shows up when you hover */
+.nav-link:hover {
+    color: #5b8db8;
+    background-size: 80% 2px;
+}
+
+/* home has the line so you know what page your on */
+.nav-link.active {
+    background-image: none;
+    text-decoration: underline;
+    text-decoration-color: #f2c4cf;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+}
+
+.promo-box {
+    background-color: #fbf8f4;
+    border-radius: 15px;
+}
+
+.promo-box h3 {
+    color: #233D32;
+}
+
+.promo-btn {
+    background-color: #4f7a52;
+    color: white;
+}
+
+.promo-btn:hover {
+    background-color: #f2c4cf;
+    color: #2c3e50;
+}
+
+/* header section */
+
+.hero {
+    background-color: #e2efdf;
+    padding: 90px 60px;
+}
+
+/* little words on top */
+.small-title {
+    font-style: italic;
+    font-size: 17px;
+    color: #5b8db8;
+}
+
+.hero h1 {
+    font-size: 52px;
+    max-width: 550px;
+}
+
+/* keeps the sentence from going all the way across */
+.hero p {
+    max-width: 450px;
+}
+
+/* The "Shop best sellers" button */
+.btn-fern {
+    background-color: #5b8db8;
+    color: white;
+    border-radius: 6px;
+    padding: 12px 28px;
+}
+
+/* When your mouse is on the button, it turns pink */
+.btn-fern:hover {
+    background-color: #f2c4cf;
+    color: #2c3e50;
+}
+
+/* Care Categories Section */
+.care-section {
+    background-color: #F8F7F2;
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.care-section h2 {
+    color: #294435;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.care-subtitle {
+    color: #657568;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+.care-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.care-card {
+    background-color: white;
+    width: 280px;
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.care-card:hover {
+    transform: translateY(-7px);
+}
+
+.care-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.care-card h3 {
+    color: #294435;
+    font-size: 23px;
+    margin: 20px 0 10px;
+}
+
+.care-card p {
+    color: #657568;
+    font-size: 15px;
+    line-height: 1.6;
+    padding: 0 15px;
+}
+
+
+.care-card {
+    background-color: #183D32;
+    width: 280px;
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    transition: transform 0.3s;
+}
+
+.care-card:hover {
+    transform: translateY(-7px);
+}
+
+.care-card h3 {
+    color: #DDE8C8;
+    font-size: 23px;
+    margin: 20px 0 10px;
+}
+
+.care-card p {
+    color: #F5F5E9;
+    font-size: 15px;
+    line-height: 1.6;
+    padding: 0 15px;
+}
+
+.care-card a {
+    display: inline-block;
+    color: #B9D5A8;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 12px;
+}
+
+
+.care-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    padding: 15px;
+    box-sizing: border-box;
+    background-color: #F8F7F2;
+    display: block;
+}
+
+
+/* gives the jingle its own handwritten font */
+.jingle {
+  font-family: "Caveat", cursive;  /* cursive is the backup if Caveat doesn't load */
+  font-size: 28px;                 /* handwriting looks small, so this makes it bigger */
+}
+
+/* Footer */
+.site-footer {
+    background-color: #183D32;
+    color: #F5F5E9;
+    margin-top: 60px;
+}
+
+.footer-topbar {
+    text-align: center;
+    padding: 12px;
+    border-bottom: 1px solid rgba(245, 245, 233, 0.3);
+    font-size: 15px;
+}
+
+.site-footer h5 {
+    font-family: "Fraunces", serif;
+    color: #DDE8C8;
+    margin-bottom: 18px;
+}
+
+.site-footer a {
+    color: #B9D5A8;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: #f2c4cf;
+}
+
+.site-footer li {
+    margin-bottom: 8px;
+}
+
+.footer-input {
+    background: transparent;
+    border: 1px solid #F5F5E9;
+    color: #F5F5E9;
+}
+
+.footer-input::placeholder {
+    color: #c9d6c3;
+}
+
+.footer-btn {
+    background-color: #4f7a52;
+    color: white;
+}
+
+.footer-btn:hover {
+    background-color: #f2c4cf;
+    color: #2c3e50;
+}
+
+.footer-small {
+    font-size: 12px;
+    color: #c9d6c3;
+}
+
+.footer-pay {
+    font-size: 28px;
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 14px;
+    font-size: 13px;
+    border-top: 1px solid rgba(245, 245, 233, 0.3);
+}

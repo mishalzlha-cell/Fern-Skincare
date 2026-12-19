@@ -1,0 +1,328 @@
+/*Deep Forest Green — #233D32
+
+
+Fern Green — #526B52
+
+
+Warm Ivory — #E9E5D9
+
+
+Soft Sage Beige — #C5B99F
+
+
+Muted Gold — #B69A65
+
+
+Charcoal — #292B27*/
+
+
+/* The entire page */
+
+
+body {
+    background-color: #fbf8f4;
+    font-family: "Nunito", sans-serif;
+    color: #2c3e50;
+}
+
+
+/* fancy font for titles */
+h1, h2, h3 {
+    font-family: "Fraunces", serif;
+}
+
+.card-title {
+    font-family: "Fraunces", serif;
+    font-size: 22px;
+    color: #233D32;
+}
+
+.card-text {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #5a6b60;
+}
+
+.card-body .fs-2 {
+    font-family: "Fraunces", serif;
+    color: #4f7a52;
+}
+
+
+
+/* This is working on the navbar*/
+
+
+/* This makes the navbar cream with a thin pink line under it */
+.navbar {
+    background-color: #fbf8f4;
+    border-bottom: 2px solid #f2c4cf;
+   /* adds space around the navbar */
+    padding: 18px 40px;
+}
+
+
+/* fern in green */
+.navbar-brand {
+    font-family: "Fraunces", serif;
+    font-size: 26px;
+    color: #4f7a52;
+}
+
+/* Allows the card to ease out and in when hovered over */
+
+.card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    will-change: transform;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+
+.nav-link {
+    margin-left: 20px;
+    background-image: linear-gradient(rgb(242, 196, 207), rgb(242, 196, 207));
+    background-repeat: no-repeat;
+    background-position: center calc(100% - 8px);
+    background-size: 0% 2px;
+    transition: background-size 0.3s ease, color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #5b8db8;
+    background-size: 80% 2px;
+}
+
+
+
+/* pink line shows up when you hover */
+.nav-link:hover {
+    color: #5b8db8;
+    background-size: 80% 2px;
+}
+
+
+
+/* home has the line so you know what page your on */
+.nav-link.active {
+    background-image: none;
+    text-decoration: underline;
+    text-decoration-color: #f2c4cf;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+}
+
+
+
+
+/* header section */
+
+
+.hero {
+    background-color: #e2efdf;
+    padding: 90px 60px;
+    margin:auto;
+}
+
+
+/* little words on top */
+.small-title {
+    font-style: italic;
+    font-size: 17px;
+    color: #5b8db8;
+    margin: auto; /*--centers the element horizontally*/
+}
+
+
+.hero h1 {
+    font-size: 52px;
+    max-width: 550px;
+    margin:auto; /*--centers the element horizontally*/
+}
+
+
+/* keeps the sentence from going all the way across */
+.hero p {
+    max-width: 450px;
+    margin:auto;
+}
+
+
+/* The "Shop best sellers" button */
+.btn-fern {
+    background-color: #5b8db8;
+    color: white;
+    border-radius: 6px;
+    padding: 12px 28px;
+}
+
+
+/* When your mouse is on the button, it turns pink */
+.btn-fern:hover {
+    background-color: #f2c4cf;
+    color: #2c3e50;
+}
+
+
+.bestsellers {
+    text-align: center;
+}
+
+
+.card {
+    height:100%;
+} /*makes cards fill an equal amount of space*/
+
+
+
+
+.card-img-top{ /*targets all the product images*/
+    height:250px;
+    object-fit: contain; /*keeps images from stretching*/
+}
+
+
+.bestsellers-products {
+    padding-top:40px; /*adds space above the products*/
+    padding-bottom:40px; /*adds space below the products*/
+}
+
+
+
+
+/* Did You Know Section */
+.did-you-know {
+    background-color: #183D32;
+    color: #F5F5E9;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 30px auto;
+    width: 85%;
+    text-align: left;
+}
+
+
+.did-you-know h1 {
+    text-align: center;
+    color: #DDE8C8;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+
+.did-you-know h3 {
+    color: white;
+    font-size: 17px;
+    font-weight: normal;
+    line-height: 1.6;
+    margin: 15px 0;
+}
+
+
+/* makes every card in a row the same height */
+.card {
+  height: 100%;
+}
+
+
+/* stacks the stuff inside the card top to bottom */
+.card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* the description stretches to fill the extra space,
+   so the price and button get pushed to the bottom and line up */
+.card-text {
+  flex-grow: 1;
+}
+
+
+/* keeps the button from stretching across the whole card */
+.card-body .btn {
+  align-self: flex-start;
+}
+
+
+/* makes all the category photos the same height so the text fits in every card */
+.care-card img {
+  height: 260px;         /* same height for every photo */
+  width: 100%;
+  object-fit: contain;   /* shrinks the photo to fit without stretching or cutting it */
+}
+
+/* Footer */
+.site-footer {
+    background-color: #183D32;
+    color: #F5F5E9;
+    margin-top: 60px;
+}
+
+.footer-topbar {
+    text-align: center;
+    padding: 12px;
+    border-bottom: 1px solid rgba(245, 245, 233, 0.3);
+    font-size: 15px;
+}
+
+.site-footer h5 {
+    font-family: "Fraunces", serif;
+    color: #DDE8C8;
+    margin-bottom: 18px;
+}
+
+.site-footer a {
+    color: #B9D5A8;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: #f2c4cf;
+}
+
+.site-footer li {
+    margin-bottom: 8px;
+}
+
+.footer-input {
+    background: transparent;
+    border: 1px solid #F5F5E9;
+    color: #F5F5E9;
+}
+
+.footer-input::placeholder {
+    color: #c9d6c3;
+}
+
+.footer-btn {
+    background-color: #4f7a52;
+    color: white;
+}
+
+.footer-btn:hover {
+    background-color: #f2c4cf;
+    color: #2c3e50;
+}
+
+.footer-small {
+    font-size: 12px;
+    color: #c9d6c3;
+}
+
+.footer-pay {
+    font-size: 28px;
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 14px;
+    font-size: 13px;
+    border-top: 1px solid rgba(245, 245, 233, 0.3);
+}
